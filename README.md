@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # DataSci Studio — Data Science & Machine Learning Web Application
 
 A complete, full-stack interactive data analysis platform where users can upload datasets, explore data, visualize it, perform statistical analysis, and train machine learning models — all from the browser.
@@ -167,3 +168,6 @@ scikit-learn==1.7.0
 scipy==1.15.3
 seaborn==0.13.2
 ```
+=======
+# datastudio
+>>>>>>> cc7c3a187b70d6ef7ad928e414d99f36264b08c1
