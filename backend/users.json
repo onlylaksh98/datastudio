@@ -1,0 +1,28 @@
+{
+  "admin@datasci.com": {
+    "name": "Admin",
+    "password_hash": "e87abdd308fe42c9fd7ac539ddbc850d:5133bfe994e53f2b534e973ff1a48e8cfacd69f6c54f96b5c9f04353214e87a4",
+    "provider": "email",
+    "role": "admin",
+    "created_at": "2026-09-01T17:26:09.342899",
+    "last_login": "2026-10-09T14:52:02.622003",
+    "email": "admin@datasci.com"
+  },
+  "lghedaoo1189@gmail.com": {
+    "name": "LAKSH",
+    "password_hash": "213cb4a00ac55d5e3a88a361b00e1f3a:e67e6f991aaaeeb630a3c1014e86fe75103de63c2626e6f014ddb99c8c2dbc4b",
+    "provider": "email",
+    "created_at": "2026-09-01T17:31:09.380753",
+    "last_login": "2026-09-26T14:35:39.486050",
+    "email": "lghedaoo1189@gmail.com"
+  },
+  "student_tester@example.com": {
+    "name": "Student Tester",
+    "password_hash": "b10cec9a9fd3b3943b7e0da2089e7a85:20ea40127ce0686d2de9025f7fe3cc6c460f3c62de0538b94608d2cbda19ed9b",
+    "provider": "email",
+    "role": "user",
+    "created_at": "2026-09-03T19:16:27.540919",
+    "last_login": "2026-09-03T19:16:27.540919",
+    "email": "student_tester@example.com"
+  }
+}

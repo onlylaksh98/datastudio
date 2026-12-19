@@ -1,0 +1,198 @@
+[
+  {
+    "id": "sample_20261219_160353_7464865d",
+    "filename": "titanic.csv",
+    "saved_filename": "sample_20261219_160353_7464865d_titanic.csv",
+    "file_path": "C:\\Users\\LAKSH\\OneDrive\\Music\\data sci\\backend\\uploads\\sample_20261219_160353_7464865d_titanic.csv",
+    "source": "sample",
+    "uploaded_by": {
+      "email": "system@datasci.local",
+      "name": "Sample Loader",
+      "role": "system"
+    },
+    "timestamp": "2026-12-19T16:03:53.129986",
+    "rows": 891,
+    "columns": 11,
+    "missing_values": 179,
+    "duplicates": 0,
+    "file_size_bytes": 67630,
+    "file_size_formatted": "66.0 KB",
+    "column_names": [
+      "PassengerId",
+      "Survived",
+      "Pclass",
+      "Name",
+      "Sex",
+      "Age",
+      "SibSp",
+      "Parch",
+      "Ticket",
+      "Fare",
+      "Embarked"
+    ]
+  },
+  {
+    "id": "sample_20261009_161950_7a8faf28",
+    "filename": "diabetes.csv",
+    "saved_filename": "sample_20261009_161950_7a8faf28_diabetes.csv",
+    "file_path": "C:\\Users\\LAKSH\\OneDrive\\Music\\data sci\\backend\\uploads\\sample_20261009_161950_7a8faf28_diabetes.csv",
+    "source": "sample",
+    "uploaded_by": {
+      "email": "system@datasci.local",
+      "name": "Sample Loader",
+      "role": "system"
+    },
+    "timestamp": "2026-10-09T16:19:50.595580",
+    "rows": 442,
+    "columns": 11,
+    "missing_values": 0,
+    "duplicates": 0,
+    "file_size_bytes": 95580,
+    "file_size_formatted": "93.3 KB",
+    "column_names": [
+      "age",
+      "sex",
+      "bmi",
+      "bp",
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "target"
+    ]
+  },
+  {
+    "id": "sample_20261009_161949_0c41a4c8",
+    "filename": "wine.csv",
+    "saved_filename": "sample_20261009_161949_0c41a4c8_wine.csv",
+    "file_path": "C:\\Users\\LAKSH\\OneDrive\\Music\\data sci\\backend\\uploads\\sample_20261009_161949_0c41a4c8_wine.csv",
+    "source": "sample",
+    "uploaded_by": {
+      "email": "system@datasci.local",
+      "name": "Sample Loader",
+      "role": "system"
+    },
+    "timestamp": "2026-10-09T16:19:49.045636",
+    "rows": 178,
+    "columns": 14,
+    "missing_values": 0,
+    "duplicates": 0,
+    "file_size_bytes": 12440,
+    "file_size_formatted": "12.1 KB",
+    "column_names": [
+      "alcohol",
+      "malic_acid",
+      "ash",
+      "alcalinity_of_ash",
+      "magnesium",
+      "total_phenols",
+      "flavanoids",
+      "nonflavanoid_phenols",
+      "proanthocyanins",
+      "color_intensity",
+      "hue",
+      "od280/od315_of_diluted_wines",
+      "proline",
+      "target"
+    ]
+  },
+  {
+    "id": "sample_20261009_161946_b81693cd",
+    "filename": "titanic.csv",
+    "saved_filename": "sample_20261009_161946_b81693cd_titanic.csv",
+    "file_path": "C:\\Users\\LAKSH\\OneDrive\\Music\\data sci\\backend\\uploads\\sample_20261009_161946_b81693cd_titanic.csv",
+    "source": "sample",
+    "uploaded_by": {
+      "email": "system@datasci.local",
+      "name": "Sample Loader",
+      "role": "system"
+    },
+    "timestamp": "2026-10-09T16:19:46.307666",
+    "rows": 891,
+    "columns": 11,
+    "missing_values": 179,
+    "duplicates": 0,
+    "file_size_bytes": 67630,
+    "file_size_formatted": "66.0 KB",
+    "column_names": [
+      "PassengerId",
+      "Survived",
+      "Pclass",
+      "Name",
+      "Sex",
+      "Age",
+      "SibSp",
+      "Parch",
+      "Ticket",
+      "Fare",
+      "Embarked"
+    ]
+  },
+  {
+    "id": "sample_20261009_145220_73e95a4d",
+    "filename": "titanic.csv",
+    "saved_filename": "sample_20261009_145220_73e95a4d_titanic.csv",
+    "file_path": "C:\\Users\\LAKSH\\OneDrive\\Music\\data sci\\backend\\uploads\\sample_20261009_145220_73e95a4d_titanic.csv",
+    "source": "sample",
+    "uploaded_by": {
+      "email": "admin@datasci.com",
+      "name": "Admin",
+      "role": "admin"
+    },
+    "timestamp": "2026-10-09T14:52:20.230352",
+    "rows": 891,
+    "columns": 11,
+    "missing_values": 179,
+    "duplicates": 0,
+    "file_size_bytes": 67630,
+    "file_size_formatted": "66.0 KB",
+    "column_names": [
+      "PassengerId",
+      "Survived",
+      "Pclass",
+      "Name",
+      "Sex",
+      "Age",
+      "SibSp",
+      "Parch",
+      "Ticket",
+      "Fare",
+      "Embarked"
+    ]
+  },
+  {
+    "id": "ds_20260903_190729_9742118b",
+    "filename": "titanic.csv",
+    "saved_filename": "ds_20260903_190729_9742118b_titanic.csv",
+    "file_path": "C:\\Users\\LAKSH\\OneDrive\\Desktop\\NLP project\\backend\\uploads\\ds_20260903_190729_9742118b_titanic.csv",
+    "source": "upload",
+    "uploaded_by": {
+      "email": "guest@datasci.local",
+      "name": "Anonymous User",
+      "role": "guest"
+    },
+    "timestamp": "2026-09-03T19:07:29.871102",
+    "rows": 418,
+    "columns": 12,
+    "missing_values": 414,
+    "duplicates": 0,
+    "file_size_bytes": 29474,
+    "file_size_formatted": "28.8 KB",
+    "column_names": [
+      "PassengerId",
+      "Survived",
+      "Pclass",
+      "Name",
+      "Sex",
+      "Age",
+      "SibSp",
+      "Parch",
+      "Ticket",
+      "Fare",
+      "Cabin",
+      "Embarked"
+    ]
+  }
+]

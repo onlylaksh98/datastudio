@@ -1,0 +1,101 @@
+[
+  {
+    "id": "act_b66bdbdea7f8",
+    "email": "admin@datasci.com",
+    "name": "Admin",
+    "action": "login",
+    "timestamp": "2026-10-09T14:52:02.722541",
+    "ip_address": "127.0.0.1",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+  },
+  {
+    "id": "act_4b001e584893",
+    "email": "admin@datasci.com",
+    "name": "Admin",
+    "action": "login",
+    "timestamp": "2026-09-03T19:31:57.658152",
+    "ip_address": "127.0.0.1",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36"
+  },
+  {
+    "id": "act_3679cf777059",
+    "email": "lghedaoo1189@gmail.com",
+    "name": "LAKSH",
+    "action": "login",
+    "timestamp": "2026-09-03T19:30:59.136841",
+    "ip_address": "127.0.0.1",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36"
+  },
+  {
+    "id": "act_4b6592e17625",
+    "email": "admin@datasci.com",
+    "name": "Admin",
+    "action": "login",
+    "timestamp": "2026-09-03T19:26:23.374462",
+    "ip_address": "127.0.0.1",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36"
+  },
+  {
+    "id": "act_a228b1c1f1a8",
+    "email": "student_tester@example.com",
+    "name": "Student Tester",
+    "action": "login",
+    "timestamp": "2026-09-03T19:16:27.565588",
+    "ip_address": "127.0.0.1",
+    "user_agent": "python-requests/2.34.2"
+  },
+  {
+    "id": "act_73ec2580d9ac",
+    "email": "student_tester@example.com",
+    "name": "Student Tester",
+    "action": "register",
+    "timestamp": "2026-09-03T19:16:27.564574",
+    "ip_address": "127.0.0.1",
+    "user_agent": "python-requests/2.34.2"
+  },
+  {
+    "id": "act_bac30cde5cba",
+    "email": "admin@datasci.com",
+    "name": "Admin",
+    "action": "login",
+    "timestamp": "2026-09-03T19:15:31.492990",
+    "ip_address": "127.0.0.1",
+    "user_agent": "python-requests/2.34.2"
+  },
+  {
+    "id": "act_68575683c94a",
+    "email": "admin@datasci.com",
+    "name": "Admin",
+    "action": "login",
+    "timestamp": "2026-09-03T19:13:37.188689",
+    "ip_address": "127.0.0.1",
+    "user_agent": "python-requests/2.34.2"
+  },
+  {
+    "id": "act_a796677801ab",
+    "email": "admin@datasci.com",
+    "name": "Admin",
+    "action": "login",
+    "timestamp": "2026-09-03T19:12:30.275693",
+    "ip_address": "127.0.0.1",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36"
+  },
+  {
+    "id": "act_9c64cae9b206",
+    "email": "lghedaoo1189@gmail.com",
+    "name": "LAKSH",
+    "action": "login",
+    "timestamp": "2026-09-03T19:11:08.468380",
+    "ip_address": "127.0.0.1",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36"
+  },
+  {
+    "id": "act_2193e8a4e48f",
+    "email": "admin@datasci.com",
+    "name": "Admin",
+    "action": "login",
+    "timestamp": "2026-09-03T19:01:04.251440",
+    "ip_address": "127.0.0.1",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36"
+  }
+]
