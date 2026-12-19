@@ -1,4 +1,5 @@
 import os
+import re
 import sys
 
 # Ensure the backend directory is in the Python path
@@ -23,8 +24,15 @@ from routes.auth_routes import auth_bp
 def create_app():
     app = Flask(__name__)
     
-    # Configure CORS - allow frontend origin
-    CORS(app, resources={r"/api/*": {"origins": ["http://localhost:5173", "http://127.0.0.1:5173"]}},
+    # Configure CORS - allow local dev and deployed frontend origins
+    allowed_origins = [
+        "http://localhost:5173",
+        "http://127.0.0.1:5173",
+    ]
+    frontend_url = os.environ.get("FRONTEND_URL")
+    if frontend_url:
+        allowed_origins.append(frontend_url.rstrip("/"))
+    CORS(app, resources={r"/api/*": {"origins": allowed_origins + [re.compile(r"^https://.*\.netlify\.app$")]}},
          supports_credentials=True,
          allow_headers=["Content-Type", "Authorization"],
          methods=["GET", "POST", "PUT", "DELETE", "OPTIONS"])
